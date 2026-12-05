@@ -35,3 +35,11 @@ const invoice = await cuenti.createElectronicInvoice({
     { quantity: 1, unitPrice: 250000, taxRate: 0.19 }
   ]
 });
+## Roadmap
+- [ ] TypeScript strict type definitions (`.d.ts`)
+- [ ] Webhook signature verification for asynchronous DIAN CUFE responses
+- [ ] Credit note (`Nota Crédito`) and debit note (`Nota Débito`) builders
+- [ ] Multi-country tax adapter pattern for LATAM e-invoicing
+
+## License
+MIT
