@@ -1,0 +1,23 @@
+{
+  "name": "cuenti-dian-sdk",
+  "version": "1.0.0",
+  "description": "Open-source Node.js SDK and payload validator for Cuenti Electronic Invoicing & Colombian DIAN compliance",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/validator.test.js"
+  },
+  "keywords": [
+    "cuenti",
+    "dian",
+    "colombia",
+    "electronic-invoicing",
+    "facturacion-electronica",
+    "sdk",
+    "latam"
+  ],
+  "author": "Alexander Rodriguez <klientu.co@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
